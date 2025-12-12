@@ -1,0 +1,26 @@
+# Node/Expo
+node_modules/
+*.log
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# React Native / Metro
+.bundle/
+
+# TypeScript build outputs
+**/*.tsbuildinfo
+
+# OS
+.DS_Store
+
+# Env
+.env
+server/.env
+
+# Backend
+server/node_modules/
+server/dist/
+server/prisma/dev.db
+
